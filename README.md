@@ -44,6 +44,7 @@ Analista de dados e desenvolvedor full stack. Trabalho com Python e TypeScript, 
   <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" /></a>
 </p>
 
-## Projetos
+## Contato
 
-- [fraud-detection-system](https://github.com/ShinTechz/fraud-detection-system): detecção de anomalias em transações financeiras com Python, Isolation Forest e Z-score.
+- LinkedIn: [linkedin.com/in/rafaelsolumbra](https://www.linkedin.com/in/rafaelsolumbra/)
+- E-mail: [rafaelsolumbra@gmail.com](mailto:rafaelsolumbra@gmail.com)
