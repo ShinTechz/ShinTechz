@@ -4,29 +4,7 @@
 
 ## Sobre
 
-Analista de dados e desenvolvedor full stack. Trabalho com Python e TypeScript, da análise de dados e detecção de anomalias até aplicações web e automações com LLMs.
-
-## Áreas de atuação
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="assets/card-dados.svg" alt="Gráfico de linha com um ponto fora da curva destacado" width="100%" />
-      <h3>Dados</h3>
-      Detecção de anomalias em transações financeiras com Isolation Forest e Z-score.
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/card-full.svg" alt="Navegador, API e banco de dados conectados" width="100%" />
-      <h3>Full stack</h3>
-      Aplicações web com TypeScript, React, Next.js, Node.js, PostgreSQL e Supabase.
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/card-ia.svg" alt="Agente central conectado a cinco agentes" width="100%" />
-      <h3>IA e automação</h3>
-      Chatbots, sistemas multiagente com LLMs, fluxos de automação com n8n e geração de vídeo com HeyGen.
-    </td>
-  </tr>
-</table>
+Analista de dados e desenvolvedor full stack. Trabalho com Python e TypeScript, de análise de dados a aplicações web e automações com LLMs.
 
 ## Tecnologias e ferramentas
 
